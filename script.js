@@ -94,15 +94,12 @@ function showSlides(n) {
     // Remove active from all dots
     for (i = 0; i < dots.length; i++) {
         dots[i].className = dots[i].className.replace(" active", "");
+        dots[i].setAttribute('aria-pressed', 'false');
     }
 
     // Show current slide and active dot
     slides[slideIndex - 1].style.display = "block";
     slides[slideIndex - 1].className += " active";
     dots[slideIndex - 1].className += " active";
+    dots[slideIndex - 1].setAttribute('aria-pressed', 'true');
 }
-
-// Optional: Auto-play slider every 5 seconds
-setInterval(function() {
-    moveSlide(1);
-}, 5000);

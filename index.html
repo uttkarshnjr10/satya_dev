@@ -20,13 +20,14 @@
 <body>
 
     <header class="header">
-        <a href="#" class="logo">Satya Dev</a>
+        <a href="#home" class="logo">Satya Dev</a>
         <nav class="nav">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#project">Project</a>
             <a href="#experience">Experience</a>
             <a href="#skills">Skills</a>
+            <a href="documents/Satya-Dev-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
@@ -37,8 +38,14 @@
                 <h1><span id="typing-effect"></span></h1>
                 <p class="subtitle">
                     An entrepreneur and innovator with a passion for technology and business management. Designer and
-                    co-developer of Apna Manager and Manager at Bright Tool Electrical.
+                    co-developer of ApnaRegister and Manager at Bright Tool Electrical.
                 </p>
+                <div class="resume-actions">
+                    <a class="resume-btn" href="documents/Satya-Dev-Resume.pdf" target="_blank"
+                        rel="noopener noreferrer">View Resume <span>(PDF)</span></a>
+                    <a class="resume-btn resume-btn-outline" href="documents/Satya-Dev-Resume.pdf"
+                        download="Satya-Dev-Resume.pdf">Download Resume</a>
+                </div>
             </div>
             <div class="hero-image-container">
                 <img src="satya_dev.jpeg" alt="A photo of Satya Dev">
@@ -62,7 +69,7 @@
                     <p>
                         Currently, I manage <strong>Bright Tool Electrical</strong>, handling everything from daily
                         operations and client relations to strategic growth. At the same time, I co-developed and
-                        designed <strong>Apna Manager</strong>—a full-stack web platform built to streamline hotel guest
+                        designed <strong>ApnaRegister</strong>—a full-stack web platform built to streamline hotel guest
                         registration and improve security compliance.
                     </p>
                     <p>
@@ -83,14 +90,15 @@
                 <div class="project-info-side">
                     <div class="project-title-group">
                         <h3 class="project-brand">
-                            <img src="/images/logo.png" alt="ApnaManager Logo">
+                            <img src="images/logo.png" alt="ApnaRegister logo" width="1600" height="834">
                         </h3>
                         <h2 class="project-main-title">
-                            Centralized Data Management System
+                            ApnaRegister
                         </h2>
+                        <p class="project-tagline">Hotel Guest Registration &amp; Management</p>
                     </div>
                     <p>
-                        ApnaManager is a full-stack web platform designed to streamline hotel guest registration
+                        ApnaRegister is a full-stack web platform designed to streamline hotel guest registration
                         and empower law enforcement with secure, region-based access to verified data.
                     </p>
 
@@ -105,6 +113,8 @@
                             <li><strong>Role-Based Access:</strong> Separate dashboards for Hotels, Police, Regional
                                 Admins, and Super Admin.</li>
                             <li><strong>Guest Registration:</strong> Hotels can add guests with ID verification.</li>
+                            <li><strong>Room Management:</strong> Track room inventory, occupancy, and availability.</li>
+                            <li><strong>Guest Consent:</strong> Capture privacy consent and guest signatures.</li>
                             <li><strong>Police Search Tools:</strong> Officers can search guests by name, ID, or contact
                                 number.</li>
                         </ul>
@@ -112,39 +122,50 @@
                 </div>
 
                 <div class="project-slider-side">
-                    <div class="slider-container">
+                    <div class="slider-container" role="region" aria-label="ApnaRegister project screenshots" aria-roledescription="carousel">
                         <div class="slide active">
-                            <img src="/images/image1.png" alt="ApnaManager - Home Page">
-                            <div class="caption">Home Page</div>
+                            <a href="images/image1.png" target="_blank" rel="noopener noreferrer" aria-label="Open hotel dashboard screenshot at full size (new tab)">
+                                <img src="images/image1.png" alt="ApnaRegister hotel dashboard with room occupancy and C-Form overview" loading="lazy">
+                            </a>
+                            <div class="caption">Hotel Dashboard</div>
                         </div>
                         <div class="slide">
-                            <img src="/images/image2.png" alt="ApnaManager - Admin Dashboard">
-                            <div class="caption">Login</div>
+                            <a href="images/image2.png" target="_blank" rel="noopener noreferrer" aria-label="Open platform admin dashboard screenshot at full size (new tab)">
+                                <img src="images/image2.png" alt="ApnaRegister platform admin dashboard with hotel statistics and quick actions" loading="lazy">
+                            </a>
+                            <div class="caption">Platform Admin Dashboard</div>
                         </div>
                         <div class="slide">
-                            <img src="/images/image3.png" alt="ApnaManager - Hotel Form">
-                            <div class="caption">About Us</div>
+                            <a href="images/image3.png" target="_blank" rel="noopener noreferrer" aria-label="Open hotel management screenshot at full size (new tab)">
+                                <img src="images/image3.png" alt="ApnaRegister hotel management with search, status filters, and hotel actions" loading="lazy">
+                            </a>
+                            <div class="caption">Hotel Management</div>
                         </div>
                         <div class="slide">
-                            <img src="/images/image4.png" alt="ApnaManager - Police Dashboard">
-                            <div class="caption">Police Interface</div>
+                            <a href="images/image4.png" target="_blank" rel="noopener noreferrer" aria-label="Open room management screenshot at full size (new tab)">
+                                <img src="images/image4.png" alt="ApnaRegister room inventory showing available rooms" loading="lazy">
+                            </a>
+                            <div class="caption">Room Management</div>
                         </div>
                         <div class="slide">
-                            <img src="/images/image5.png" alt="ApnaManager - Reports">
-                            <div class="caption">Admin Dashboard</div>
+                            <a href="images/image5.png" target="_blank" rel="noopener noreferrer" aria-label="Open guest privacy consent screenshot at full size (new tab)">
+                                <img src="images/image5.png" alt="ApnaRegister guest privacy consent dialog with signature capture" loading="lazy">
+                            </a>
+                            <div class="caption">Guest Privacy Consent &amp; Signature</div>
                         </div>
 
-                        <button class="slider-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
-                        <button class="slider-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+                        <button type="button" class="slider-btn prev-btn" onclick="moveSlide(-1)" aria-label="Previous screenshot">&#10094;</button>
+                        <button type="button" class="slider-btn next-btn" onclick="moveSlide(1)" aria-label="Next screenshot">&#10095;</button>
                     </div>
 
                     <div class="slider-dots">
-                        <span class="dot active" onclick="currentSlide(1)"></span>
-                        <span class="dot" onclick="currentSlide(2)"></span>
-                        <span class="dot" onclick="currentSlide(3)"></span>
-                        <span class="dot" onclick="currentSlide(4)"></span>
-                        <span class="dot" onclick="currentSlide(5)"></span>
+                        <button type="button" class="dot active" onclick="currentSlide(1)" aria-label="Show hotel dashboard" aria-pressed="true"></button>
+                        <button type="button" class="dot" onclick="currentSlide(2)" aria-label="Show platform admin dashboard" aria-pressed="false"></button>
+                        <button type="button" class="dot" onclick="currentSlide(3)" aria-label="Show hotel management" aria-pressed="false"></button>
+                        <button type="button" class="dot" onclick="currentSlide(4)" aria-label="Show room management" aria-pressed="false"></button>
+                        <button type="button" class="dot" onclick="currentSlide(5)" aria-label="Show guest privacy consent" aria-pressed="false"></button>
                     </div>
+                    <p class="gallery-hint">Select a screenshot to view it at full size.</p>
                 </div>
             </div>
         </div>
